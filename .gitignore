@@ -1,0 +1,16 @@
+# Generated HTML catalogs
+*.html
+
+# Backup files
+*.backup_*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
